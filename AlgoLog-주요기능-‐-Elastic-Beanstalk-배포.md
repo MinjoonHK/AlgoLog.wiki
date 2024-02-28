@@ -30,7 +30,7 @@
 ```
 
 
-### 3.Elastic Beanstalk 에 배포하기
+### 3.Elastic Beanstalk 에 배포하기 1단계
 
 ```
 1. npm run build 로 프로젝트 빌드하기
@@ -48,10 +48,9 @@
 - preset 은 Single Instance 선택 (Free tier)
 - 다음페이지로
 
-5. Service Access 설정
-![image](https://github.com/MinjoonHK/AlgoLog/assets/108560916/7944138c-7bf6-49b0-af2b-8b05b340648a)
-
-
-
-
 ```
+
+### 4. Elastic Beanstalk 배포 2단계
+
+Service Access 설정
+![image](https://github.com/MinjoonHK/AlgoLog/assets/108560916/7944138c-7bf6-49b0-af2b-8b05b340648a)
