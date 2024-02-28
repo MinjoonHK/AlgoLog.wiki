@@ -46,7 +46,6 @@
 - Version Label 작성 (Ex: Version1.0)
 - build 한 파일 .zip 으로 압축해서 업로드
 - preset 은 Single Instance 선택 (Free tier)
-- 다음페이지로
 
 ```
 
