@@ -54,3 +54,10 @@
 
 Service Access 설정
 ![image](https://github.com/MinjoonHK/AlgoLog/assets/108560916/7944138c-7bf6-49b0-af2b-8b05b340648a)
+
+
+### 5. Elastic Beanstalk 배포 3단게
+
+```
+나머지는 전부 Default Setting 으로 설정
+```
