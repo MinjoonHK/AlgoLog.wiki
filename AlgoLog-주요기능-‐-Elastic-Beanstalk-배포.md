@@ -28,3 +28,30 @@
 3. 추후 다시 사용하기 위해 이름은 aws-elasticbeanstalk-service-role 로 지정
 
 ```
+
+
+### 3.Elastic Beanstalk 에 배포하기
+
+```
+1. npm run build 로 프로젝트 빌드하기
+
+2. Elastic Beanstalk 검색
+
+3. 필수 작성항목 작성
+- 이름: ExampleProject
+- 플랫폼: 프로젝트 환경 (Ex. Nodejs v18)
+
+4. Application Code 탭에서
+- Upload your Code 선택
+- Version Label 작성 (Ex: Version1.0)
+- build 한 파일 .zip 으로 압축해서 업로드
+- preset 은 Single Instance 선택 (Free tier)
+- 다음페이지로
+
+5. Service Access 설정
+![image](https://github.com/MinjoonHK/AlgoLog/assets/108560916/7944138c-7bf6-49b0-af2b-8b05b340648a)
+
+
+
+
+```
